@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "design-token-automation"
+version = "0.1.0"
+description = "Cross-platform design token propagation from a single YAML source to CSS, Swift, and Kotlin"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6.0"]
+
+[project.scripts]
+design-tokens = "design_token_automation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
